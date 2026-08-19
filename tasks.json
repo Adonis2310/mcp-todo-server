@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "preparar presentacion",
+    "descripcion": "Armar las diapositivas para la reunión del lunes",
+    "prioridad": "alta",
+    "completada": true
+  },
+  {
+    "id": 2,
+    "nombre": "Responder Correos",
+    "descripcion": "Revisar bandeja de entrada del cliente",
+    "prioridad": "media",
+    "completada": true
+  },
+  {
+    "id": 3,
+    "nombre": "Actualizar repositorio",
+    "descripcion": "Subir cambios finales a GitHub",
+    "prioridad": "alta",
+    "completada": false
+  }
+]
