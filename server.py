@@ -1,6 +1,9 @@
 import sys
 import os
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+
+_lib_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib")
+if os.path.exists(_lib_path):
+    sys.path.insert(0, _lib_path)
 
 import json
 from mcp.server.fastmcp import FastMCP
