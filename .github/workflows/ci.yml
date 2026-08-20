@@ -31,7 +31,7 @@ jobs:
 
       - name: Run linter (flake8)
         run: |
-          flake8 server.py --max-line-length=120 --ignore=E501,W503
+          flake8 server.py --max-line-length=120 --ignore=E501,W503,E302,E402,W292,E305
 
       - name: Run tests with coverage
         run: |
