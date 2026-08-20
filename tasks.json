@@ -18,6 +18,20 @@
     "nombre": "Actualizar repositorio",
     "descripcion": "Subir cambios finales a GitHub",
     "prioridad": "alta",
+    "completada": true
+  },
+  {
+    "id": 4,
+    "nombre": "Revisar correos del cliente",
+    "descripcion": "Responder consultas pendientes de la reunión",
+    "prioridad": "media",
+    "completada": false
+  },
+  {
+    "id": 5,
+    "nombre": "Preparar informe mensual",
+    "descripcion": "Consolidar métricas de agosto",
+    "prioridad": "alta",
     "completada": false
   }
 ]

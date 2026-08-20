@@ -1,5 +1,8 @@
-import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+
+import json
 from mcp.server.fastmcp import FastMCP
 
 # Ruta al archivo donde se guardan las tareas

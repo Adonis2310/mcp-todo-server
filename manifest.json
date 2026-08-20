@@ -1,0 +1,47 @@
+{
+  "manifest_version": "0.2",
+  "name": "todo-server",
+  "display_name": "Todo Server MCP",
+  "version": "1.0.0",
+  "description": "Servidor MCP para gestion de tareas pendientes",
+  "long_description": "Servidor MCP que expone un sistema de gestion de tareas pendientes. Permite consultar la lista de tareas, agregar nuevas tareas con prioridad, marcar tareas como completadas, y generar un resumen diario del estado de las tareas.",
+  "author": {
+    "name": "Adonis",
+    "email": "adonis.fajardo@outlook.es"
+  },
+  "homepage": "https://github.com/Adonis2310/mcp-todo-server",
+  "documentation": "https://github.com/Adonis2310/mcp-todo-server",
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "C:\\Users\\adoni\\mcp-todo-server\\venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\adoni\\mcp-todo-server\\server.py"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "add_task",
+      "description": "Agrega una nueva tarea a la lista de pendientes con nombre, descripcion y prioridad"
+    },
+    {
+      "name": "complete_task",
+      "description": "Marca una tarea como completada dado su ID"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "daily_summary",
+      "description": "Genera un resumen del estado actual de las tareas, priorizando las de alta prioridad",
+      "text": "Genera un resumen diario del estado de las tareas, con el total de tareas, cuantas estan completadas, cuantas pendientes, y el detalle de las pendientes ordenado por prioridad."
+    }
+  ],
+  "keywords": ["mcp", "todo", "tareas", "tasks", "productividad"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Adonis2310/mcp-todo-server"
+  }
+}
